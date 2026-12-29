@@ -1,0 +1,2 @@
+# Un lien de playlist (ou d'album) Spotify par ligne, puis enregistrez (Commit changes).
+# Les lignes qui commencent par # sont ignorées.
